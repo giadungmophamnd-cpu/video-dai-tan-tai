@@ -1,0 +1,374 @@
+{
+ "_ghi_chu": "Thông số bản mẫu 03 «Đội quân bảo vệ giàn gấc». Đường dẫn tính từ thư mục dự án; assets: là tệp có sẵn trong bộ. Cách điền: xem scripts/CACH_DUNG.md.",
+ "ten_ra": "03_minh-hoa-ai_9x16.mp4",
+ "nhac": "NH0011",
+ "nhac_muc": 0.22,
+ "logo": false,
+ "im_truoc": 0.35,
+ "im_sau": 0.45,
+ "duoi_ket": 2.2,
+ "the_ket": {
+  "dong_phan_phoi": "Phân phối tại Việt Nam",
+  "cong_ty": "CÔNG TY TNHH MTV TM-DV",
+  "ten": "ĐẠI TẤN TÀI",
+  "nhan_so": "Hotline / Zalo",
+  "so": "0913 763 957"
+ },
+ "canh": [
+  {
+   "giong": "giong/g01.mp3",
+   "nguon": "clip/v01.mp4",
+   "loai": "ai",
+   "nhan": "Mô phỏng minh họa",
+   "phu_de": [
+    [
+     "Bà con ơi, ngay trên giàn gấc nhà mình",
+     9
+    ],
+    [
+     "đang có một trận chiến mà mắt thường không thấy được.",
+     11
+    ]
+   ]
+  },
+  {
+   "giong": "giong/g02.mp3",
+   "nguon": "vuon-that.mp4",
+   "loai": "that",
+   "tu_giay": 0.0,
+   "cat_x": 478,
+   "phu_de": [
+    [
+     "Mầm bệnh nằm sẵn trong đất,",
+     6
+    ],
+    [
+     "bay theo gió, bám lên lá, lên trái.",
+     8
+    ],
+    [
+     "Cây yếu là nó lấn tới liền.",
+     7
+    ]
+   ],
+   "nhan": "Cảnh thật"
+  },
+  {
+   "giong": "giong/g03.mp3",
+   "nguon": "clip/v03.mp4",
+   "loai": "ai",
+   "nhan": "Mô phỏng minh họa",
+   "phu_de": [
+    [
+     "Dưới đất, mầm bệnh tấn công bộ rễ.",
+     8
+    ]
+   ],
+   "doan": [
+    0.0,
+    3.5
+   ],
+   "cat": [
+    608,
+    1080,
+    56,
+    0
+   ]
+  },
+  {
+   "giong": "giong/g04.mp3",
+   "nguon": "clip/v04.mp4",
+   "loai": "ai",
+   "nhan": "Mô phỏng minh họa",
+   "phu_de": [
+    [
+     "Trên tán lá, bào tử nấm chờ dịp bám vô.",
+     10
+    ],
+    [
+     "Đợi thấy bệnh rồi mới ôm bình đi xịt",
+     9
+    ],
+    [
+     "là mình đã chậm một bước.",
+     6
+    ]
+   ]
+  },
+  {
+   "giong": "giong/g05.mp3",
+   "nguon": "vuon-that.mp4",
+   "loai": "that",
+   "tu_giay": 64.0,
+   "cat_x": 478,
+   "phu_de": [
+    [
+     "Làm hữu cơ theo cách của Đại Tấn Tài",
+     9
+    ],
+    [
+     "là dàn quân bảo vệ cây, từ dưới lên trên.",
+     9
+    ]
+   ],
+   "do_sang": -0.06,
+   "mo_toi": 90,
+   "tieu_de": [
+    "DÀN QUÂN",
+    "BẢO VỆ CÂY"
+   ],
+   "phu_tieu_de": "TỪ DƯỚI LÊN TRÊN"
+  },
+  {
+   "giong": "giong/g06.mp3",
+   "nguon": "clip/v06.mp4",
+   "loai": "ai",
+   "nhan": "Mô phỏng minh họa",
+   "phu_de": [
+    [
+     "Công binh DETOXAMIN đi trước,",
+     9
+    ],
+    [
+     "giải độc đất, làm đất tơi xốp lại.",
+     8
+    ]
+   ],
+   "the_san_pham": {
+    "binh": "CÔNG BINH",
+    "ten": [
+     "DETOXAMIN"
+    ]
+   }
+  },
+  {
+   "giong": "giong/g07.mp3",
+   "nguon": "clip/v07.mp4",
+   "loai": "ai",
+   "nhan": "Mô phỏng minh họa",
+   "phu_de": [
+    [
+     "Bộ binh WINNER là đội vệ sĩ vi sinh,",
+     10
+    ],
+    [
+     "dựng hàng rào sinh học quanh bộ rễ,",
+     8
+    ],
+    [
+     "ức chế mầm bệnh trong đất.",
+     6
+    ]
+   ],
+   "doan": [
+    0.0,
+    5.0
+   ],
+   "the_san_pham": {
+    "binh": "BỘ BINH",
+    "ten": [
+     "WINNER"
+    ]
+   }
+  },
+  {
+   "giong": "giong/g08.mp3",
+   "nguon": "clip/v08b.mp4",
+   "loai": "ai",
+   "nhan": "Mô phỏng minh họa",
+   "phu_de": [
+    [
+     "Hậu cần là bộ ba AMINO 95, NUTRIVAC, CALCIMAG,",
+     16
+    ],
+    [
+     "phun qua lá, nuôi cây sung sức,",
+     7
+    ],
+    [
+     "tăng khả năng kháng sâu bệnh.",
+     6
+    ]
+   ],
+   "doan": [
+    0.0,
+    8.0
+   ],
+   "cat": [
+    600,
+    1067,
+    0,
+    20
+   ],
+   "the_san_pham": {
+    "binh": "HẬU CẦN · PHUN QUA LÁ",
+    "ten": [
+     "AMINO 95 plus",
+     "NUTRIVAC",
+     "CALCIMAG"
+    ]
+   }
+  },
+  {
+   "giong": "giong/g09.mp3",
+   "nguon": "clip/v09d.mp4",
+   "loai": "ai",
+   "nhan": "Mô phỏng minh họa",
+   "phu_de": [
+    [
+     "Trên cao, không quân PROTECTOR",
+     8
+    ],
+    [
+     "phủ một lớp màng chắn sinh học lên lá,",
+     9
+    ],
+    [
+     "che chắn không cho bào tử nấm xâm nhập.",
+     9
+    ]
+   ],
+   "the_san_pham": {
+    "binh": "KHÔNG QUÂN",
+    "ten": [
+     "PROTECTOR"
+    ]
+   },
+   "nhan_y": 110,
+   "the_y": 180,
+   "cham_toi_da": 1.35,
+   "doan_ghep": [
+    {
+     "tu": 0.0,
+     "den": 3.55,
+     "chuyen": [
+      0.15,
+      1.5
+     ],
+     "khung_dau": [
+      27,
+      0,
+      666
+     ],
+     "khung_cuoi": [
+      0,
+      0,
+      490
+     ]
+    },
+    {
+     "tu": 6.8,
+     "den": 7.95,
+     "chuyen": [
+      6.8,
+      7.95
+     ],
+     "khung_dau": [
+      170,
+      466,
+      400
+     ],
+     "khung_cuoi": [
+      184,
+      480,
+      372
+     ]
+    },
+    {
+     "tu": 6.8,
+     "den": 8.0,
+     "chuyen": [
+      6.8,
+      8.9
+     ],
+     "khung_dau": [
+      262,
+      0,
+      418
+     ],
+     "khung_cuoi": [
+      274,
+      12,
+      396
+     ]
+    }
+   ]
+  },
+  {
+   "giong": "giong/g10.mp3",
+   "nguon": "vuon-that.mp4",
+   "loai": "that",
+   "tu_giay": 527.0,
+   "cat_x": 754,
+   "phu_de": [
+    [
+     "Trên phun, dưới tưới và bón gốc,",
+     7
+    ],
+    [
+     "chứ không dựa vào một cái.",
+     6
+    ],
+    [
+     "Phòng bệnh hơn trị bệnh.",
+     5
+    ]
+   ],
+   "nhan": "Cảnh thật"
+  },
+  {
+   "giong": "giong/g11.mp3",
+   "nguon": "clip/v11.mp4",
+   "loai": "ai",
+   "nhan": "Mô phỏng minh họa",
+   "phu_de": [
+    [
+     "Cây khỏe thì mầm bệnh khó lấn.",
+     7
+    ],
+    [
+     "Giống như người mình khỏe, thì ít bị bệnh lặt vặt.",
+     11
+    ]
+   ],
+   "chu_lon": [
+    [
+     "CÂY KHỎE TỪ GỐC",
+     "trang"
+    ],
+    [
+     "BẢO VỆ TỪ SỚM",
+     "vang"
+    ]
+   ]
+  },
+  {
+   "giong": "giong/g12.mp3",
+   "nguon": "vuon-that.mp4",
+   "loai": "that",
+   "tu_giay": 534.0,
+   "cat_x": 478,
+   "phu_de": [
+    [
+     "Cần tư vấn cách làm hữu cơ,",
+     7
+    ],
+    [
+     "bà con liên hệ hotline và Zalo",
+     9
+    ],
+    [
+     "Công ty Đại Tấn Tài, số 0913 763 957.",
+     16
+    ],
+    [
+     "Theo dõi kênh để xem thêm nghen.",
+     7
+    ]
+   ],
+   "lam_mo": true,
+   "do_sang": -0.08,
+   "the_ket": true
+  }
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "_ghi_chu": "Thông số bản mẫu 08 «Hoa Mai giới thiệu WINNER». Đường dẫn tính từ thư mục dự án; assets: là tệp có sẵn trong bộ. Cách điền: xem scripts/CACH_DUNG.md.",
+ "ten_ra": "08_nguoi-mau-ai_9x16.mp4",
+ "nhac": "NH0027",
+ "nhac_thap_hon_loi_db": 20,
+ "duoi_sau_chu_cuoi": 0.5,
+ "moc_chu": "moc_clip.json",
+ "nhan_ai": "Nhân vật AI",
+ "logo": true,
+ "chai": {
+  "winner": {
+   "anh": "assets:anh/chai-winner-500ml-that.jpg",
+   "khung": [
+    760,
+    230,
+    1800,
+    2470
+   ]
+  },
+  "detoxamin": {
+   "anh": "assets:anh/chai-detoxamin-500ml-that.jpg",
+   "khung": [
+    760,
+    230,
+    1800,
+    2470
+   ]
+  }
+ },
+ "the_ket": {
+  "dong_phan_phoi": "Phân phối tại Việt Nam",
+  "cong_ty": "CÔNG TY TNHH MTV TM-DV",
+  "ten": "ĐẠI TẤN TÀI",
+  "nhan_so": "Hotline/Zalo:",
+  "so": "0913 763 957"
+ },
+ "canh": [
+  {
+   "id": 1,
+   "loai": "noi",
+   "clip": "clip-thu/clip-c01-a_omni_1080p.mp4",
+   "bat_dau": 0.0,
+   "noi_xong": 7.6,
+   "phu_de": [
+    [
+     "Chào bà con, Mai đây!",
+     0
+    ],
+    [
+     "Bà con có hay gặp cảnh",
+     6
+    ],
+    [
+     "{đất kém tơi xốp},|{rễ cây yếu} không?",
+     12
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "loai": "noi",
+   "clip": "clip-omni/c02_1080p.mp4",
+   "bat_dau": 0.65,
+   "noi_xong": 7.68,
+   "phu_de": [
+    [
+     "Vụ trước {cây bệnh nặng},",
+     0
+    ],
+    [
+     "{rơm rạ chậm mục},",
+     5
+    ],
+    [
+     "{phân chuồng} ủ lâu {chưa hoai},",
+     9
+    ],
+    [
+     "bà con lo phải không?",
+     15
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "loai": "noi",
+   "clip": "clip-omni/c03_1080p.mp4",
+   "bat_dau": 0.7,
+   "noi_xong": 7.2,
+   "phu_de": [
+    [
+     "Bà con ơi, đây là {WINNER}",
+     0
+    ],
+    [
+     "của {Đại Tấn Tài}:",
+     6,
+     2.5
+    ],
+    [
+     "{vi sinh mạnh}, {rễ vững vàng},",
+     10
+    ],
+    [
+     "{mùa màng bội thu}.",
+     16
+    ]
+   ],
+   "chen": {
+    "kieu": "can_chai",
+    "chai": "winner",
+    "tu": 2.2,
+    "den": 3.7
+   }
+  },
+  {
+   "id": 4,
+   "loai": "noi",
+   "clip": "clip-omni/c04b_1080p.mp4",
+   "bat_dau": 0.4,
+   "noi_xong": 6.32,
+   "phu_de": [
+    [
+     "{WINNER} có|{bốn loại vi sinh có ích},",
+     0
+    ],
+    [
+     "chuyên làm mục {rơm rạ},",
+     8
+    ],
+    [
+     "{xác bã cây trồng}.",
+     13
+    ]
+   ],
+   "chen": {
+    "kieu": "chai_va_bang",
+    "chai": "winner",
+    "tu": 1.4,
+    "den": null,
+    "bang": {
+     "tieu_de": [
+      "4 LOẠI VI SINH",
+      "CÓ ÍCH"
+     ],
+     "dong": [
+      "Trichoderma",
+      "Bacillus",
+      "Streptomyces",
+      "Pseudomonas"
+     ]
+    }
+   }
+  },
+  {
+   "id": 5,
+   "loai": "noi",
+   "clip": "clip-omni/c05d_1080p.mp4",
+   "bat_dau": 0.45,
+   "noi_xong": 6.1,
+   "phu_de": [
+    [
+     "{Một là} {tăng sức đề kháng},",
+     0
+    ],
+    [
+     "tạo {hàng rào sinh học}",
+     6
+    ],
+    [
+     "bảo vệ {vùng rễ},",
+     11
+    ],
+    [
+     "{hạn chế mầm bệnh}.",
+     15
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "loai": "noi",
+   "clip": "clip-omni/c06_1080p.mp4",
+   "bat_dau": 0.45,
+   "noi_xong": 7.34,
+   "phu_de": [
+    [
+     "{Hai là} {cải tạo đất},",
+     0
+    ],
+    [
+     "làm mục nhanh|{rơm rạ}, {phân chuồng},",
+     5
+    ],
+    [
+     "giúp {đất tơi xốp}, {màu mỡ} hơn.",
+     12
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "loai": "noi",
+   "clip": "clip-omni/c07b_1080p.mp4",
+   "bat_dau": 0.45,
+   "noi_xong": 6.52,
+   "phu_de": [
+    [
+     "{Ba là} kích thích {bộ rễ}",
+     0
+    ],
+    [
+     "phát triển {sâu và rộng},",
+     5
+    ],
+    [
+     "giúp cây sinh trưởng|{khỏe mạnh}.",
+     10
+    ]
+   ]
+  },
+  {
+   "id": 8,
+   "loai": "noi",
+   "clip": "clip-omni/c08_1080p.mp4",
+   "bat_dau": 0.4,
+   "noi_xong": 7.44,
+   "phu_de": [
+    [
+     "Cây đang trồng thì {tưới gốc},",
+     0
+    ],
+    [
+     "{phun lá} lúc {chiều mát},",
+     6
+    ],
+    [
+     "{năm bảy ngày một lần},",
+     11
+    ],
+    [
+     "liên tiếp {ba lần}.",
+     16
+    ]
+   ]
+  },
+  {
+   "id": 9,
+   "loai": "noi",
+   "clip": "clip-omni/c09b_1080p.mp4",
+   "bat_dau": 0.4,
+   "noi_xong": 6.2,
+   "phu_de": [
+    [
+     "Mai dặn nè:",
+     0
+    ],
+    [
+     "{tưới ướt đẫm} vùng rễ,",
+     3
+    ],
+    [
+     "{đừng trộn chung}|{thuốc gốc đồng}",
+     8
+    ],
+    [
+     "hay {thuốc sát khuẩn mạnh}.",
+     14
+    ]
+   ],
+   "toi_da": 6.42
+  },
+  {
+   "id": 10,
+   "loai": "noi",
+   "clip": "clip-omni/c10_1080p.mp4",
+   "bat_dau": 0.3,
+   "noi_xong": 5.96,
+   "phu_de": [
+    [
+     "Muốn hiệu quả hơn,",
+     0
+    ],
+    [
+     "bà con dùng chung|phân hữu cơ {DETOXAMIN},",
+     4
+    ],
+    [
+     "thành {bộ đôi cải tạo đất}.",
+     12
+    ]
+   ],
+   "chen": {
+    "kieu": "hai_chai",
+    "chai": [
+     "winner",
+     "detoxamin"
+    ],
+    "ten": [
+     "WINNER",
+     "DETOXAMIN"
+    ],
+    "tu": 3.35,
+    "den": null
+   }
+  },
+  {
+   "loai": "the_so",
+   "dai": 2.5,
+   "chai": "winner",
+   "nhan_so": "Hotline/Zalo:",
+   "so": "0913 763 957"
+  },
+  {
+   "id": 12,
+   "loai": "noi",
+   "clip": "clip-omni/c12_1080p.mp4",
+   "bat_dau": 0.35,
+   "noi_xong": 4.2,
+   "phu_de": [
+    [
+     "Cảm ơn bà con đã xem,",
+     0
+    ],
+    [
+     "{hẹn gặp lại} bà con|ở video sau nha!",
+     6
+    ]
+   ]
+  },
+  {
+   "loai": "the_ket",
+   "dai": 3.0
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+tam_bo_dung_*/
+tam/
+*.log
+*.tmp
+*.mp4
+*.mov
+*.wav
+Thumbs.db
+.DS_Store
