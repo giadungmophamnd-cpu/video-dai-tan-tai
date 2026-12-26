@@ -1,6 +1,6 @@
 ---
 name: video-dai-tan-tai
-description: Bộ 8 kiểu video và luật video của Công ty Đại Tấn Tài. Dùng khi người dùng nói "kiểu 01" đến "kiểu 08" (hoặc "kiểu 0X") "trong bộ Video Đại Tấn Tài", "làm video Đại Tấn Tài", "làm video theo bộ Đại Tấn Tài", hoặc nhờ sửa, dựng, kiểm một video của Đại Tấn Tài.
+description: Bộ 8 kiểu video và luật video của Công ty Đại Tấn Tài. Dùng khi người dùng nói "dạng 1" đến "dạng 8" (hoặc "dạng X", ví dụ "làm dạng 4"), "kiểu 1" đến "kiểu 8", "kiểu 01" đến "kiểu 08" (hoặc "kiểu 0X"), có hay không kèm "trong bộ Video Đại Tấn Tài"; khi người dùng nói "làm video Đại Tấn Tài", "làm video theo bộ Đại Tấn Tài", hoặc nhờ sửa, dựng, kiểm một video của Đại Tấn Tài.
 ---
 
 # Bộ Video Đại Tấn Tài
@@ -19,7 +19,15 @@ Trả lời và báo cáo bằng tiếng Việt đơn giản, đánh số, khôn
    6. `06_phong-su-hanh-trinh.md`
    7. `07_quang-cao-san-pham.md`
    8. `08_nguoi-mau-ai-cam-san-pham.md`
-3. Người dùng chưa nói kiểu nào thì hỏi, kèm danh sách 8 kiểu.
+3. Cách gọi kiểu: «dạng N», «kiểu N», «kiểu 0N» cùng nghĩa, đều ứng với tệp kiểu số N ở trên (ví dụ «dạng 4», «kiểu 4», «kiểu 04» đều là `04_thu-nghiem-so-sanh.md`). Người dùng nói số ngoài 1–8 hoặc chưa nói kiểu nào thì hỏi lại, kèm danh sách 8 kiểu, mỗi kiểu một dòng:
+   1. Chuyên gia chia sẻ
+   2. Hướng dẫn thực hành
+   3. Minh họa AI
+   4. Thử nghiệm so sánh
+   5. Phỏng vấn khách hàng
+   6. Phóng sự hành trình
+   7. Quảng cáo sản phẩm
+   8. Người mẫu AI cầm sản phẩm giới thiệu và bán hàng
 4. Nghiên cứu thị trường, đối thủ: `references/PHU_LUC_NGHIEN_CUU_THI_TRUONG.md`.
 
 ## Luật không được bỏ

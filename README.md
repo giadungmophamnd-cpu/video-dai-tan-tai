@@ -22,8 +22,19 @@ irm https://raw.githubusercontent.com/giadungmophamnd-cpu/video-dai-tan-tai/main
 Gõ cho Claude, ví dụ:
 
 ```
-Làm video kiểu 03 trong bộ Video Đại Tấn Tài
+Làm video dạng 4 trong bộ Video Đại Tấn Tài
 ```
+
+Nói «dạng 4», «kiểu 4» hay «kiểu 04» đều được. 8 kiểu:
+
+1. Chuyên gia chia sẻ
+2. Hướng dẫn thực hành
+3. Minh họa AI
+4. Thử nghiệm so sánh
+5. Phỏng vấn khách hàng
+6. Phóng sự hành trình
+7. Quảng cáo sản phẩm
+8. Người mẫu AI cầm sản phẩm giới thiệu và bán hàng
 
 Câu đầy đủ của từng kiểu nằm ở mục (d) trong tệp kiểu đó.
 
